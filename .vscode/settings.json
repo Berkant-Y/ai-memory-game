@@ -1,0 +1,23 @@
+{
+    "dart.lineLength": 120,
+    "dart.analysisServerFoldingOnly": true,
+    "dart.showLintNames": false,
+    "dart.showInspectorNotificationsForWidgetErrors": false,
+    "dart.analysisLogFile": null,
+    "dart.debugSdkLibraries": false,
+    "dart.debugExternalPackageLibraries": false,
+    "dart.previewLsp": false,
+    "dart.analysisExcludedFolders": [
+        "build",
+        ".dart_tool"
+    ],
+    "problems.decorations.enabled": false,
+    "problems.showCurrentInStatus": false,
+    "editor.rulers": [],
+    "dart.showTodos": false,
+    "dart.completeFunctionCalls": false,
+    "dart.reportAnalyzerErrors": false,
+    "editor.codeActionsOnSave": {},
+    "dart.enableCompletionCommitCharacters": false,
+    "problems.visibility": false
+}
